@@ -24,14 +24,16 @@ jobs:
           node --version
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           if ([int](node -p 'process.versions.node.split(".")[0]') -lt 22) { throw 'Node.js 22+ required' }
-      - name: .NET 10 for model-free execution regression
+      - name: .NET 11 SDK for model-free execution regression
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
-        # A shared hosted installation can select a preinstalled newer SDK.
-        # Isolate this regression's SDK so child processes also resolve .NET 10.
+        # Keep child processes on the isolated SDK 11. The .NET 10 install
+        # supplies the matching offline targeting packs and runtime.
         env:
-          DOTNET_INSTALL_DIR: ${{ runner.temp }}/model-routing-dotnet-10
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/model-routing-dotnet-11
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: |
+            10.0.405
+            11.0.101
       - name: Strict package PowerShell analysis (consumer settings)
         shell: pwsh
         run: |
