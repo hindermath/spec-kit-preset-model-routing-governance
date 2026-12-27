@@ -1,13 +1,13 @@
 {
   "id": "model-routing-governance",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "priority": 61,
   "readers": [
     "docs/user-guide.md",
     "docs/user-guide.EN.md",
     "docs/documentation-closeout.md"
   ],
-  "sourceBaseCommit": "2fa457197fb99c0636428d7f09966c811d295509",
+  "sourceBaseCommit": "67b00769e54bf267e0098ab5bff665bccc1769c3",
   "preserveHistoricalEvidence": true,
   "publicationEvidenceVersion": "0.1.6"
 }
