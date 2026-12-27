@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: model-routing-governance
 
-<!-- current-package: 0.2.9 -->
+<!-- current-package: 0.3.0 -->
 
-Paketkennung: **v0.2.9**. [Patch und Veröffentlichungsnachweis](release-0.2.9-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht ein Quellcommit. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.3.0**. [Versionsnachweis](release-0.3.0-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht ein Quellcommit. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.2.9. The release page and external archive evidence prove publication, not a source commit. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.3.0. The release page and external archive evidence prove publication, not a source commit. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.1.6-validation.md).
 
@@ -98,3 +98,13 @@ Diese Namen bezeichnen verfügbare Starter; sie sind kein Auftrag, jede Datei an
 - [Manifest und Voraussetzungen](../preset.yml)
 - [Stabiler Command-Rollenvertrag](../model-routing.json)
 - [Dokumentationsumfang, Sichtung und Prüfgrenzen](documentation-closeout.md)
+
+## Konfiguration und Zugriffsnachweis
+
+Unterscheide im Feld accessEvidence Profil, Rollenbindung, Anmeldung und tatsächlichen Zugriff. Status und Aktualisierung stellen keine Modellanfrage. NotChecked belegt keinen Zugriff. Prüfe bei Bedarf nur mit gesonderter Freigabe die konkrete Rolle und das Modell im aktuellen Kontext. Halte bei abweichender Bindung, verweigertem Zugriff oder nicht erreichbarem Dienst an und dokumentiere die Ursache ohne Zugangsdaten.
+
+Eine erfolgreiche Anmeldung belegt keinen Modellzugriff. Vermerke bei kostenpflichtigen Anfragen Umfang und Freigabe vorab. Nach einem Bindungswechsel ist ein alter Nachweis ungültig.
+
+DE: `profile` übernimmt den bisherigen Status. Nur bei `Aligned` gilt die lokale Rollenbindung als abgeglichen. In allen anderen Fällen bleibt `roleBinding` auf `Unverified`. `authentication` und `modelAccess` bleiben im lokalen Bericht `NotChecked`. Die bisherigen Exitcodes bleiben erhalten.
+
+EN: `profile` mirrors the existing status. Only `Aligned` confirms local role mapping. Otherwise `roleBinding` is `Unverified`. Local `authentication` and `modelAccess` remain `NotChecked`. Exit codes are unchanged.

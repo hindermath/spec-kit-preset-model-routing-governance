@@ -10,17 +10,27 @@
 
 [Lesende Fast-Profile / Read-only fast-profile compatibility](docs/fast-read-only-compatibility.md)
 
-<!-- current-package: 0.2.9 -->
+<!-- current-package: 0.3.0 -->
 
-Paketkennung: **v0.2.9**. Dieses Dokument beschreibt das versionierte Paket.
+**Konfiguration und Zugriffsnachweis / Configuration and access evidence**
+
+Unterscheide im Feld accessEvidence Profil, Rollenbindung, Anmeldung und tatsächlichen Zugriff. Status und Aktualisierung stellen keine Modellanfrage. NotChecked belegt keinen Zugriff. Prüfe bei Bedarf nur mit gesonderter Freigabe die konkrete Rolle und das Modell im aktuellen Kontext. Halte bei abweichender Bindung, verweigertem Zugriff oder nicht erreichbarem Dienst an und dokumentiere die Ursache ohne Zugangsdaten.
+
+<span lang="en">Read accessEvidence separately for profile, role binding, authentication and modelAccess. Status and refresh send no model request. NotChecked proves no access. If needed, use a separately authorized live preflight for the specific role, model and current context. Stop on changed binding, denied access or unavailable service and record the reason without credentials.</span>
+
+DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
+
+EN: Use the installation example after publication is verified.
+
+Paketkennung: **v0.3.0**. Dieses Dokument beschreibt das versionierte Paket.
 Den tatsächlichen Veröffentlichungsstatus belegt die
-[GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.2.9).
-Der [Patch-Nachweis](docs/release-0.2.9-validation.md) beschreibt die
-Korrektur des Veröffentlichungslinks; ein Quellcommit allein belegt keine Veröffentlichung.
+[GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.0).
+Der [Versionsnachweis](docs/release-0.3.0-validation.md) beschreibt die
+Trennung von Profil und Zugriff. Die Veröffentlichung ist separat zu prüfen.
 
-*Package identity: v0.2.9. This document describes the versioned package.
-The GitHub release page records actual publication. The patch record explains
-the publication-link correction; a source commit alone does not prove publication.*
+*Package identity: v0.3.0. This document describes the versioned package.
+The GitHub release page records actual publication. The version record explains
+local access evidence. Verify publication separately.*
 
 **Leserpfad / Reader path:** [Deutsch](docs/user-guide.md) · [English](docs/user-guide.EN.md).
 
@@ -201,7 +211,7 @@ DE: Installation des versionierten Pakets; vorhandene Voraussetzungen zuerst pr�
 EN: Install the versioned package after checking its prerequisites.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.2.9.zip --priority 61
+specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.0.zip --priority 61
 ```
 
 License: MIT.
