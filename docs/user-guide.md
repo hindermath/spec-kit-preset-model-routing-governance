@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: model-routing-governance
 
-<!-- current-package: 0.3.0 -->
+<!-- current-package: 0.3.1 -->
 
-Paketkennung: **v0.3.0**. [Versionsnachweis](release-0.3.0-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht ein Quellcommit. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.3.1**. [Versionsnachweis](release-0.3.1-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht ein Quellcommit. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.3.0. The release page and external archive evidence prove publication, not a source commit. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.3.1. The release page and external archive evidence prove publication, not a source commit. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.1.6-validation.md).
 

@@ -1,8 +1,8 @@
 # User guide: model-routing-governance
 
-<!-- current-package: 0.3.0 -->
+<!-- current-package: 0.3.1 -->
 
-Package identity: **v0.3.0**. [Patch and publication evidence](release-0.3.0-validation.md). The release page, not a source commit, proves publication and the external archive hash. Earlier version records below remain historical.
+Package identity: **v0.3.1**. [Patch and publication evidence](release-0.3.1-validation.md). The release page, not a source commit, proves publication and the external archive hash. Earlier version records below remain historical.
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.1.6-validation.md).
 
