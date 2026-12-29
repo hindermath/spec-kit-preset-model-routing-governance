@@ -10,7 +10,7 @@
 
 [Lesende Fast-Profile / Read-only fast-profile compatibility](docs/fast-read-only-compatibility.md)
 
-<!-- current-package: 0.3.0 -->
+<!-- current-package: 0.3.1 -->
 
 **Konfiguration und Zugriffsnachweis / Configuration and access evidence**
 
@@ -22,13 +22,13 @@ DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
 
 EN: Use the installation example after publication is verified.
 
-Paketkennung: **v0.3.0**. Dieses Dokument beschreibt das versionierte Paket.
+Paketkennung: **v0.3.1**. Dieses Dokument beschreibt das versionierte Paket.
 Den tatsächlichen Veröffentlichungsstatus belegt die
-[GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.0).
-Der [Versionsnachweis](docs/release-0.3.0-validation.md) beschreibt die
+[GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1).
+Der [Versionsnachweis](docs/release-0.3.1-validation.md) beschreibt die
 Trennung von Profil und Zugriff. Die Veröffentlichung ist separat zu prüfen.
 
-*Package identity: v0.3.0. This document describes the versioned package.
+*Package identity: v0.3.1. This document describes the versioned package.
 The GitHub release page records actual publication. The version record explains
 local access evidence. Verify publication separately.*
 
@@ -211,7 +211,7 @@ DE: Installation des versionierten Pakets; vorhandene Voraussetzungen zuerst pr�
 EN: Install the versioned package after checking its prerequisites.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.0.zip --priority 61
+specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.1.zip --priority 61
 ```
 
 License: MIT.

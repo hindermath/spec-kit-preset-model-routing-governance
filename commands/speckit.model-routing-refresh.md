@@ -40,6 +40,21 @@ DE: Unterscheide im Feld accessEvidence Profil, Rollenbindung, Anmeldung und tat
 
 EN: Read accessEvidence separately for profile, role binding, authentication and modelAccess. Status and refresh send no model request. NotChecked proves no access. If needed, use a separately authorized live preflight for the specific role, model and current context. Stop on changed binding, denied access or unavailable service and record the reason without credentials.
 
+## Startnachweis des Runners / Runner start evidence
+
+DE: Lies nur vorhandene Nachweise. Vor dem ersten Arbeitsschritt muss der Runner separat mit
+einer erlaubten synthetischen Probe pro Rolle die tatsächlich gestartete Programmdatei,
+Version, Arbeitsordner, Lese- und Schreibrechte der benötigten Pfade, Modellbindung,
+Rückgabecode und erwartete Antwort belegen. Ein Modellname oder erfolgreicher Login genügt
+nicht. Bei Kontextwechsel, geänderter Bindung oder Ablauf die Probe gezielt erneuern. Keine
+Zugangsdaten protokollieren.
+
+EN: Read existing evidence only. Before work starts the runner must separately prove the
+actual executable, version, working directory, required read and write permissions, model
+binding, exit status and expected response with an authorized synthetic probe per role. A
+model name or login alone is insufficient. Repeat affected probes on context change, binding
+drift or expiry. Record no credentials.
+
 ## Nutzungshilfe / Reader help
 
 DE: Stabile Aufgabenrollen an ausdrücklich eingerichtete lokale Profile binden; die Grenzen dieses Releases sichtbar halten. Diese Command-Erklärung ändert keine Berechtigungen oder Voraussetzungen.
