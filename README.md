@@ -1,5 +1,31 @@
 # Model Routing Governance
 
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
+
+Kläre, welche Aufgabe ein Modell übernehmen soll und ob der Zugriff geprüft ist.
+
+<a id="preset-start"></a>
+
+## Einstieg / Getting started
+
+**v0.3.1** · Spec Kit `>=0.8.3` · Priorität / Priority **61**
+
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info model-routing-governance` mit der [Paketbeschreibung](preset.yml).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
+
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1) · [Versionshinweise v0.3.1](docs/release-0.3.1-validation.md) · [Früherer Nachweis v0.1.6](docs/release-0.1.6-validation.md)
+
+**English**
+
+Find out which task a model should handle and whether access has been checked. Start in the project folder containing `.specify`. Check `specify preset list` before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
+
+## Technische Referenz / Technical reference
+
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
+
+Earlier changes apply to the versions named there. Your installation may differ from this package.
+
 [CI-Exitcodes / CI exit codes](docs/ci-exit-code-integrity.md)
 
 [Normale Runner-Ausfuehrung / Production runner integration](docs/execution-integration.md)
@@ -203,6 +229,8 @@ Codex and Antigravity remain unchanged. No provider switch happens silently.
 
 The second command in the invocation block refreshes, for example, a local
 Codex binding only after explicit authorization.
+
+<a id="preset-install"></a>
 
 ## Installation
 
