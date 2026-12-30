@@ -65,27 +65,64 @@ jobs:
         if: runner.os != 'Windows'
         shell: bash
         run: bash tests/test-model-routing-discovery.sh
-      - name: Adapter and unchanged legacy contracts (offline)
+      - name: Offline contracts - Adapter and legacy parity
         shell: pwsh
+        timeout-minutes: 5
         run: |
           pwsh -NoProfile -File tests/test-additive-adapters.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Harness result transport
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-harness-result-transport.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Model selection
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-broad-model-selection.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Smoke process contract
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-live-smoke-contract.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Execution policy
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-execution-policy.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Paired validation
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-paired-validation.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Process ownership
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-validation-hardening.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - .NET build and run
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-live-smoke-dotnet.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - SDK and adapter transports
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           node --test tests/test-sdk-bridge.mjs tests/test-adapter-transports.mjs
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Offline contracts - Release status and clean checkout
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
           pwsh -NoProfile -File tests/test-release-status.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           git diff --exit-code
