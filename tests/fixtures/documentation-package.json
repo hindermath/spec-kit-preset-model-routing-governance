@@ -1,6 +1,6 @@
 {
   "id": "model-routing-governance",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "priority": 61,
   "readers": [
     "docs/user-guide.md",

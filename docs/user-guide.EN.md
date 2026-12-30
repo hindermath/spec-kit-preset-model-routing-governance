@@ -1,10 +1,10 @@
 # Model Routing Governance – User guide
 
-<!-- current-package: 0.3.0 -->
+<!-- current-package: 0.3.1 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.3.0** · [Release](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.0) · [Version notes v0.3.0](release-0.3.0-validation.md) · [Earlier record v0.1.6](release-0.1.6-validation.md)
+**v0.3.1** · [Release](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1) · [Version notes v0.3.1](release-0.3.1-validation.md) · [Earlier record v0.1.6](release-0.1.6-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info model-routing-governance
 specify preset resolve model-routing-policy-template
 ~~~
 
-Expect `info` to show `model-routing-governance` at v0.3.0. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `model-routing-governance` at v0.3.1. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 

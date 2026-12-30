@@ -1,7 +1,5 @@
 # Model Routing Governance
 
-<!-- current-package: 0.3.0 -->
-
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
 Kläre, welche Aufgabe ein Modell übernehmen soll und ob der Zugriff geprüft ist.
@@ -10,13 +8,13 @@ Kläre, welche Aufgabe ein Modell übernehmen soll und ob der Zugriff geprüft i
 
 ## Einstieg / Getting started
 
-**v0.3.0** · Spec Kit `>=0.8.3` · Priorität / Priority **61**
+**v0.3.1** · Spec Kit `>=0.8.3` · Priorität / Priority **61**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info model-routing-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.0) · [Versionshinweise v0.3.0](docs/release-0.3.0-validation.md) · [Früherer Nachweis v0.1.6](docs/release-0.1.6-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1) · [Versionshinweise v0.3.1](docs/release-0.3.1-validation.md) · [Früherer Nachweis v0.1.6](docs/release-0.1.6-validation.md)
 
 **English**
 
@@ -38,11 +36,33 @@ Earlier changes apply to the versions named there. Your installation may differ 
 
 [Lesende Fast-Profile / Read-only fast-profile compatibility](docs/fast-read-only-compatibility.md)
 
+<!-- current-package: 0.3.1 -->
+
 **Konfiguration und Zugriffsnachweis / Configuration and access evidence**
 
 Unterscheide im Feld accessEvidence Profil, Rollenbindung, Anmeldung und tatsächlichen Zugriff. Status und Aktualisierung stellen keine Modellanfrage. NotChecked belegt keinen Zugriff. Prüfe bei Bedarf nur mit gesonderter Freigabe die konkrete Rolle und das Modell im aktuellen Kontext. Halte bei abweichender Bindung, verweigertem Zugriff oder nicht erreichbarem Dienst an und dokumentiere die Ursache ohne Zugangsdaten.
 
 <span lang="en">Read accessEvidence separately for profile, role binding, authentication and modelAccess. Status and refresh send no model request. NotChecked proves no access. If needed, use a separately authorized live preflight for the specific role, model and current context. Stop on changed binding, denied access or unavailable service and record the reason without credentials.</span>
+
+DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
+
+EN: Use the installation example after publication is verified.
+
+Paketkennung: **v0.3.1**. Dieses Dokument beschreibt das versionierte Paket.
+Den tatsächlichen Veröffentlichungsstatus belegt die
+[GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1).
+Der [Versionsnachweis](docs/release-0.3.1-validation.md) beschreibt die
+Trennung von Profil und Zugriff. Die Veröffentlichung ist separat zu prüfen.
+
+*Package identity: v0.3.1. This document describes the versioned package.
+The GitHub release page records actual publication. The version record explains
+local access evidence. Verify publication separately.*
+
+**Leserpfad / Reader path:** [Deutsch](docs/user-guide.md) · [English](docs/user-guide.EN.md).
+
+Historischer Nachweis / Historical record:
+[Release 0.1.6](docs/release-0.1.6-validation.md).
+Er gilt nur für seinen damaligen Umfang. / It applies only to its recorded scope.
 
 ## Deutsch
 
@@ -219,7 +239,7 @@ DE: Installation des versionierten Pakets; vorhandene Voraussetzungen zuerst pr�
 EN: Install the versioned package after checking its prerequisites.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.0.zip --priority 61
+specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.1.zip --priority 61
 ```
 
 License: MIT.

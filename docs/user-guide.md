@@ -1,10 +1,10 @@
 # Model Routing Governance – Anleitung
 
-<!-- current-package: 0.3.0 -->
+<!-- current-package: 0.3.1 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.3.0** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.0) · [Versionshinweise v0.3.0](release-0.3.0-validation.md) · [Früherer Nachweis v0.1.6](release-0.1.6-validation.md)
+**v0.3.1** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.1) · [Versionshinweise v0.3.1](release-0.3.1-validation.md) · [Früherer Nachweis v0.1.6](release-0.1.6-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info model-routing-governance
 specify preset resolve model-routing-policy-template
 ~~~
 
-`info` soll `model-routing-governance` in Version v0.3.0 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `model-routing-governance` in Version v0.3.1 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
