@@ -107,6 +107,8 @@ EN: `profile` mirrors the existing status. Only `Aligned` confirms local role ma
 
 ## Vor einer Wiederaufnahme
 
+**Manuelle Prüfung durch die Laufsteuerung.** Der Resolver vergleicht Profil und Katalog. Er liefert `modelAccess=NotChecked`. Er prüft weder den Arbeitsordner noch die Gültigkeit eines Zugriffs. Halte den Start zurück, bis die zuständige Person oder die aufrufende Steuerung die folgenden externen Belege geprüft hat.
+
 Vergleiche vor dem ersten Aufruf und nach jeder Wartezeit das gebundene Profil im tatsächlichen Arbeitsordner mit dem letzten geprüften Stand. Halte pro Rolle Versionen, ausführbaren Pfad, Dienststatus, Offline-Bestand, Zeitpunkt und Gültigkeit des unabhängigen Zugriffsbelegs fest. Verwende keine Zugangsdaten im Bericht. Eine Modellliste allein belegt den Zugriff nicht.
 
 Bei einem Wechsel von Verzeichnis, Werkzeug oder Rolle sowie bei abgelaufenem Beleg melde den betroffenen Schritt und den fehlenden Nachweis. Nur abhängige Schritte warten. Führe für den Status keine Anmeldung, Modellanfrage oder Erneuerung aus. Prüfe als Gegenprobe dasselbe Profil mit fehlendem Werkzeug im neuen Ordner und mit abgelaufenem Zugriff. Beide Fälle müssen vor dem Aufruf auffallen.

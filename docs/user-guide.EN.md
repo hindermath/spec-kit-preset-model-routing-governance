@@ -107,6 +107,8 @@ EN: `profile` mirrors the existing status. Only `Aligned` confirms local role ma
 
 ## Before resuming
 
+**Manual check by the run coordinator.** The resolver compares the profile and catalogue and returns `modelAccess=NotChecked`. It does not check the working directory or access expiry. Hold the start until the owner or calling coordinator has checked the following external evidence.
+
 Before first use and after waiting, compare the bound profile in the actual working directory with the last verified state. Record versions, executable path, service status, offline inventory and the time and validity of independent access evidence per role. Exclude credentials. Model discovery alone does not establish access.
 
 When the directory, tool or role changes or evidence expires, report the affected step and missing proof. Only dependent steps wait. Status must never log in, call a model or renew evidence. As negative checks use the same profile with a missing tool in the new directory and with expired access. Detect both before invocation.
