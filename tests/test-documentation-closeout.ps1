@@ -204,6 +204,10 @@ if ($CohortRoot) {
     }
     Assert-DocRequirement ($count -eq 49) '49 declarations; no skipped missing catalogs'
 }
+$contractText = [IO.File]::ReadAllText((Join-Path $root 'commands/speckit.model-routing-status.md'))
+foreach ($term in @('modelAccess=NotChecked', 'Manuelle Prüfung', 'Manual check', 'abgelaufenem Zugriff', 'expired access')) {
+    Assert-DocRequirement ($contractText.Contains($term)) "Required evidence: $term"
+}
 "PASS: $script:checks documentation assertions; own declarations=$ownCount; no models/network/writes."
 # DE/EN: Publication/history semantics remain separate from runtime contracts.
 & (Join-Path $PSScriptRoot 'test-release-status.ps1')

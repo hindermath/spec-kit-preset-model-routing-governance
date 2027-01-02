@@ -1,5 +1,9 @@
 # model-routing-governance v0.3.3
 
+**Vorbereitung.** Dieser Stand dokumentiert die Vorbereitung (`NotEstablishedAtPreparation`). Installiere die Version erst nach Veröffentlichung des Tags und Prüfung der Archivsumme auf der [Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases).
+
+**Preparation.** This record covers preparation only (`NotEstablishedAtPreparation`). Wait for the published tag and verify the archive digest on the [release page](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases) before installing.
+
 [Versionsdaten / Version record](release-0.3.3-preparation.json) · [Deutsch](user-guide.md) · [English](user-guide.EN.md)
 
 Änderungen seit v0.3.2 / Changes since v0.3.2
