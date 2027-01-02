@@ -34,6 +34,7 @@ function Test-ReleasePreparation {
             ($PackageVersion -ceq '0.2.6' -and $Value.changeKind -ceq 'CiExitCodePropagation' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
             ($PackageVersion -ceq '0.2.7' -and $Value.changeKind -ceq 'SecurityHardening' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
             ($PackageVersion -ceq '0.2.8' -and $Value.changeKind -ceq 'DocumentationCorrection' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
+            ($PackageVersion -ceq '0.3.3' -and $Value.changeKind -ceq 'GuidanceUpdate' -and $Value.previousReleaseVersion -ceq '0.3.2' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
             ($PackageVersion -ceq '0.3.2' -and $Value.changeKind -ceq 'DocumentationPatch' -and $Value.previousReleaseVersion -ceq '0.3.1' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
             ($PackageVersion -ceq '0.3.1' -and $Value.changeKind -ceq 'WorkflowGuidance' -and $Value.previousReleaseVersion -ceq '0.3.0' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or
             ($PackageVersion -ceq '0.3.0' -and $Value.changeKind -ceq 'AccessEvidence' -and -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -or

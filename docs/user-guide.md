@@ -1,10 +1,10 @@
 # Model Routing Governance – Anleitung
 
-<!-- current-package: 0.3.2 -->
+<!-- current-package: 0.3.3 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.3.2** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases) · [Versionshinweise v0.3.2](release-0.3.2-validation.md) · [Früherer Nachweis v0.1.6](release-0.1.6-validation.md)
+**v0.3.3** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases) · [Versionshinweise v0.3.3](release-0.3.3-validation.md) · [Früherer Nachweis v0.1.6](release-0.1.6-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info model-routing-governance
 specify preset resolve model-routing-policy-template
 ~~~
 
-`info` soll `model-routing-governance` in Version v0.3.2 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `model-routing-governance` in Version v0.3.3 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
@@ -104,3 +104,13 @@ Eine erfolgreiche Anmeldung belegt keinen Modellzugriff. Vermerke bei kostenpfli
 DE: `profile` übernimmt den bisherigen Status. Nur bei `Aligned` gilt die lokale Rollenbindung als abgeglichen. In allen anderen Fällen bleibt `roleBinding` auf `Unverified`. `authentication` und `modelAccess` bleiben im lokalen Bericht `NotChecked`. Die bisherigen Exitcodes bleiben erhalten.
 
 EN: `profile` mirrors the existing status. Only `Aligned` confirms local role mapping. Otherwise `roleBinding` is `Unverified`. Local `authentication` and `modelAccess` remain `NotChecked`. Exit codes are unchanged.
+
+## Vor einer Wiederaufnahme
+
+**Manuelle Prüfung durch die Laufsteuerung.** Der Resolver vergleicht Profil und Katalog. Er liefert `modelAccess=NotChecked`. Er prüft weder den Arbeitsordner noch die Gültigkeit eines Zugriffs. Halte den Start zurück, bis die zuständige Person oder die aufrufende Steuerung die folgenden externen Belege geprüft hat.
+
+Vergleiche vor dem ersten Aufruf und nach jeder Wartezeit das gebundene Profil im tatsächlichen Arbeitsordner mit dem letzten geprüften Stand. Halte pro Rolle Versionen, ausführbaren Pfad, Dienststatus, Offline-Bestand, Zeitpunkt und Gültigkeit des unabhängigen Zugriffsbelegs fest. Verwende keine Zugangsdaten im Bericht. Eine Modellliste allein belegt den Zugriff nicht.
+
+Bei einem Wechsel von Verzeichnis, Werkzeug oder Rolle sowie bei abgelaufenem Beleg melde den betroffenen Schritt und den fehlenden Nachweis. Nur abhängige Schritte warten. Führe für den Status keine Anmeldung, Modellanfrage oder Erneuerung aus. Prüfe als Gegenprobe dasselbe Profil mit fehlendem Werkzeug im neuen Ordner und mit abgelaufenem Zugriff. Beide Fälle müssen vor dem Aufruf auffallen.
+
+[Vor einer Wiederaufnahme](../commands/speckit.model-routing-status.md) · [v0.3.3](release-0.3.3-validation.md)

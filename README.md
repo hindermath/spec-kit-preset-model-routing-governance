@@ -8,17 +8,17 @@ Kläre, welche Aufgabe ein Modell übernehmen soll und ob der Zugriff geprüft i
 
 ## Einstieg / Getting started
 
-**v0.3.2** · Spec Kit `>=0.8.3` · Priorität / Priority **61**
+**v0.3.3** · Spec Kit `>=0.8.3` · Priorität / Priority **61**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info model-routing-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Release-Ziel v0.3.2](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.2) · [Versionshinweise v0.3.2](docs/release-0.3.2-validation.md) · [Früherer Nachweis v0.1.6](docs/release-0.1.6-validation.md)
+[Release-Ziel v0.3.3](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.3) · [Versionshinweise v0.3.3](docs/release-0.3.3-validation.md) · [Früherer Nachweis v0.1.6](docs/release-0.1.6-validation.md)
 
-Installiere v0.3.2 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
+Installiere v0.3.3 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
 
-Install v0.3.2 only once the release page lists this version and its verified archive.
+Install v0.3.3 only once the release page lists this version and its verified archive.
 
 **English**
 
@@ -40,7 +40,7 @@ Earlier changes apply to the versions named there. Your installation may differ 
 
 [Lesende Fast-Profile / Read-only fast-profile compatibility](docs/fast-read-only-compatibility.md)
 
-<!-- current-package: 0.3.2 -->
+<!-- current-package: 0.3.3 -->
 
 **Konfiguration und Zugriffsnachweis / Configuration and access evidence**
 
@@ -52,13 +52,13 @@ DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
 
 EN: Use the installation example after publication is verified.
 
-Paketkennung: **v0.3.2**. Dieses Dokument beschreibt das versionierte Paket.
+Paketkennung: **v0.3.3**. Dieses Dokument beschreibt das versionierte Paket.
 Den tatsächlichen Veröffentlichungsstatus belegt die
 [GitHub-Release-Seite](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases).
-Der [Versionsnachweis](docs/release-0.3.2-validation.md) beschreibt die
+Der [Versionsnachweis](docs/release-0.3.3-validation.md) beschreibt die
 Trennung von Profil und Zugriff. Die Veröffentlichung ist separat zu prüfen.
 
-*Package identity: v0.3.2. This document describes the versioned package.
+*Package identity: v0.3.3. This document describes the versioned package.
 The GitHub release page records actual publication. The version record explains
 local access evidence. Verify publication separately.*
 
@@ -243,7 +243,7 @@ DE: Installation des versionierten Pakets; vorhandene Voraussetzungen zuerst pr�
 EN: Install the versioned package after checking its prerequisites.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.2.zip --priority 61
+specify preset add --from https://github.com/hindermath/spec-kit-preset-model-routing-governance/archive/refs/tags/v0.3.3.zip --priority 61
 ```
 
 License: MIT.
