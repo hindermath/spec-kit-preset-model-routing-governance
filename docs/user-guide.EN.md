@@ -1,10 +1,10 @@
 # Model Routing Governance – User guide
 
-<!-- current-package: 0.3.2 -->
+<!-- current-package: 0.3.3 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.3.2** · [Release](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases) · [Version notes v0.3.2](release-0.3.2-validation.md) · [Earlier record v0.1.6](release-0.1.6-validation.md)
+**v0.3.3** · [Release](https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases) · [Version notes v0.3.3](release-0.3.3-validation.md) · [Earlier record v0.1.6](release-0.1.6-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info model-routing-governance
 specify preset resolve model-routing-policy-template
 ~~~
 
-Expect `info` to show `model-routing-governance` at v0.3.2. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `model-routing-governance` at v0.3.3. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
@@ -104,3 +104,11 @@ Successful sign-in cannot prove model access. Record scope and approval before a
 DE: `profile` übernimmt den bisherigen Status. Nur bei `Aligned` gilt die lokale Rollenbindung als abgeglichen. In allen anderen Fällen bleibt `roleBinding` auf `Unverified`. `authentication` und `modelAccess` bleiben im lokalen Bericht `NotChecked`. Die bisherigen Exitcodes bleiben erhalten.
 
 EN: `profile` mirrors the existing status. Only `Aligned` confirms local role mapping. Otherwise `roleBinding` is `Unverified`. Local `authentication` and `modelAccess` remain `NotChecked`. Exit codes are unchanged.
+
+## Before resuming
+
+Before first use and after waiting, compare the bound profile in the actual working directory with the last verified state. Record versions, executable path, service status, offline inventory and the time and validity of independent access evidence per role. Exclude credentials. Model discovery alone does not establish access.
+
+When the directory, tool or role changes or evidence expires, report the affected step and missing proof. Only dependent steps wait. Status must never log in, call a model or renew evidence. As negative checks use the same profile with a missing tool in the new directory and with expired access. Detect both before invocation.
+
+[Before resuming](../commands/speckit.model-routing-status.md) · [v0.3.3](release-0.3.3-validation.md)

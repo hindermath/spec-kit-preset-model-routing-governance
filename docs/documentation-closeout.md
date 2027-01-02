@@ -1,6 +1,6 @@
 # Dokumentationsabschluss / Documentation closeout: v0.1.6
 
-<!-- current-package: 0.3.2 -->
+<!-- current-package: 0.3.3 -->
 
 ## Veröffentlichungsabschluss / Publication closeout
 
@@ -45,3 +45,7 @@ Tests cover manifest/install line, local links, explicit navigation anchors, lan
 Rendered evidence: All 28 DE/EN guides were checked offline with Pandoc and local Chrome for language metadata, headings, link text, anchors, table headers and keyboard focus. No document overflow was found at 320 pixels. Visual spot checks covered the German routing introduction at 320 pixels and the English Autonomous introduction at 1000 pixels. This does not prove the GitHub rendering. Screen-reader, Braille, comprehensive zoom/reflow and representative-user tests remain unperformed; do not claim complete AA or B2 acceptance.
 
 Distribution is preset source/documentation only, no Home Runtime sync. Collected exact-head human review precedes delivery. Tests grant no approval. Later publication requires actual archive/commit/SHA-256 verification and disposable installation. No consumer rollout, operational profile/installed-lock changes or community submission. Re-evaluate after head, review, source/version or publication changes.
+
+## v0.3.3 · UpdateRequired
+
+Vor einer Wiederaufnahme / Before resuming. [commands/speckit.model-routing-status.md](../commands/speckit.model-routing-status.md) · [DE](user-guide.md) · [EN](user-guide.EN.md).

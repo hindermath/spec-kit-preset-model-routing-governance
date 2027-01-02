@@ -70,3 +70,15 @@ EN: Bind stable task roles to explicitly configured local profiles; keep this re
 Keep technical field names and states unchanged; never alter them just to pass.
 See the [English reader path](https://github.com/hindermath/spec-kit-preset-model-routing-governance/blob/main/docs/user-guide.EN.md)
 for introduction, terms, example, result and troubleshooting.
+
+## Vor einer Wiederaufnahme
+
+Vergleiche vor dem ersten Aufruf und nach jeder Wartezeit das gebundene Profil im tatsächlichen Arbeitsordner mit dem letzten geprüften Stand. Halte pro Rolle Versionen, ausführbaren Pfad, Dienststatus, Offline-Bestand, Zeitpunkt und Gültigkeit des unabhängigen Zugriffsbelegs fest. Verwende keine Zugangsdaten im Bericht. Eine Modellliste allein belegt den Zugriff nicht.
+
+Bei einem Wechsel von Verzeichnis, Werkzeug oder Rolle sowie bei abgelaufenem Beleg melde den betroffenen Schritt und den fehlenden Nachweis. Nur abhängige Schritte warten. Führe für den Status keine Anmeldung, Modellanfrage oder Erneuerung aus. Prüfe als Gegenprobe dasselbe Profil mit fehlendem Werkzeug im neuen Ordner und mit abgelaufenem Zugriff. Beide Fälle müssen vor dem Aufruf auffallen.
+
+## Before resuming
+
+Before first use and after waiting, compare the bound profile in the actual working directory with the last verified state. Record versions, executable path, service status, offline inventory and the time and validity of independent access evidence per role. Exclude credentials. Model discovery alone does not establish access.
+
+When the directory, tool or role changes or evidence expires, report the affected step and missing proof. Only dependent steps wait. Status must never log in, call a model or renew evidence. As negative checks use the same profile with a missing tool in the new directory and with expired access. Detect both before invocation.

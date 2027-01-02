@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "model-routing-governance",
+  "packageVersion": "0.3.3",
+  "historicalPublicationVersion": "0.1.6",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "e1f6606d10e0a31bca83ed83ccaddf40db8ef807",
+  "previousReleaseVersion": "0.3.2",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-model-routing-governance/releases/tag/v0.3.3",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "GuidanceUpdate",
+  "authorizationReference": "Owner approved delivery and archive verification",
+  "preparedAt": "2027-01-02T17:31:05.951122+00:00",
+  "commandsChanged": true,
+  "authorizationScope": "MergeAndSync and release after checks"
+}
